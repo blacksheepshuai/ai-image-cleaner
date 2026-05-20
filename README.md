@@ -1,7 +1,7 @@
 # AI Image Cleaner / AI 图片净化工具
 
 A lightweight browser extension that automatically cleans metadata from AI-generated images, including EXIF and C2PA.  
-整个插件可以自动清理 AI 生成图片中的元数据，包括 EXIF 和 C2PA。
+一个轻量级浏览器插件，可自动清理 AI 生成图片中的元数据，包括 EXIF 和 C2PA。
 
 Everything runs locally in your browser.  
 整个过程完全在浏览器本地完成。
@@ -13,15 +13,15 @@ No upload. No server. No tracking.
 
 ## Features / 功能
 
-- One-click clean download / 一键净化下载  
-- Remove most EXIF metadata / 移除大部分 EXIF 元数据  
-- Remove most C2PA metadata / 移除大部分 C2PA 元数据  
-- Remove software export information / 移除软件导出信息  
-- Local browser processing / 本地浏览器处理  
-- Firefox support / 支持 Firefox  
-- Chrome support / 支持 Chrome  
-- Lightweight / 轻量级  
-- No external dependencies / 无第三方依赖
+- **One-click clean download / 一键净化下载**  
+- **Remove most EXIF metadata / 移除大部分 EXIF 元数据**  
+- **Remove most C2PA metadata / 移除大部分 C2PA 元数据**  
+- **Remove software export information / 移除软件导出信息**  
+- **Local browser processing / 本地浏览器处理**  
+- **Firefox support / 支持 Firefox**  
+- **Chrome support / 支持 Chrome**  
+- **Lightweight / 轻量级**  
+- **No external dependencies / 无第三方依赖**
 
 ---
 
@@ -46,6 +46,14 @@ This removes most embedded metadata while preserving the visible image.
 
 ---
 
+## Demo Screenshot / 演示截图
+
+![Preview Screenshot](screenshots/demo.png)
+
+> ⚠️ 确保 `screenshots/demo.png` 文件已上传到仓库中，并且路径大小写完全一致。
+
+---
+
 ## Installation / 安装方法
 
 ### Firefox
@@ -63,20 +71,13 @@ This removes most embedded metadata while preserving the visible image.
 
 ---
 
-## Demo Screenshot / 演示截图
-
-![preview](screenshots/demo.png)
-
----
-
 ## File Structure / 文件结构
-
-ai-image-cleaner/  
-├── manifest.json  
-├── content.js  
-├── icon.png  
-├── README.md  
-└── screenshots/  
+ai-image-cleaner/
+├── manifest.json
+├── content.js
+├── icon.png
+├── README.md
+└── screenshots/
 └── demo.png
 
 ---
