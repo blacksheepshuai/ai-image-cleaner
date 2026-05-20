@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "AI Image Cleaner",
+  "version": "1.0",
+  "description": "自动净化 AI 图片 metadata",
+  "permissions": [
+    "downloads"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://*.openai.com/*",
+        "https://gemini.google.com/*",
+        "https://aistudio.google.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
